@@ -20,11 +20,11 @@ load_dotenv()  # lee el archivo .env (si existe) y carga sus variables
 # "Cualquier persona con el enlace". Para usar la suya, cambie este enlace.
 CARPETA_DRIVE = os.getenv(
     "CARPETA_DRIVE",
-    "https://drive.google.com/drive/folders/1hPsVeoEksGDCkAozOPLGIkCxSXUZOm80")
+    "https://drive.google.com/drive/folders/1VRNhBoou34hD2Om8BIi9B04CKr95-sFM?usp=sharing")
 
 # Dónde quedan los documentos en el computador y dónde se guarda la base vectorial
 CARPETA_DOCUMENTOS = "documentos"
-PIE_DE_PAGINA = "Documento público para clientes"   # texto que se repite en cada hoja del PDF
+PIE_DE_PAGINA = "cameloft.com.co   |   Página"
 CARPETA_BASE = os.getenv("CARPETA_BASE", "base_vectorial")
 COLECCION = "superfresco"  # en ChromaDB, una colección es como una tabla
 
@@ -42,8 +42,8 @@ MODELOS_PARA_COMPARAR = ["llama3.2:3b", "gemma3:4b", "gemma4:12b", "gemma4:26b"]
 
 # Parámetros del RAG
 TAMANO_FRAGMENTO = 600       # caracteres máximos por fragmento
-FRAGMENTOS_A_RECUPERAR = 4   # cuántos fragmentos se le pasan al modelo
-DISTANCIA_MAXIMA = 0.62      # si el fragmento más cercano está más lejos, no hay respuesta
+FRAGMENTOS_A_RECUPERAR = 5   # cuántos fragmentos se le pasan al modelo
+DISTANCIA_MAXIMA = 0.75      # si el fragmento más cercano está más lejos, no hay respuesta
 
 # Canal de Telegram
 TELEGRAM_TOKEN = os.getenv("TELEGRAM_TOKEN")

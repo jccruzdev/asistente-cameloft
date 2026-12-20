@@ -4,7 +4,7 @@ ChromaDB guarda, por cada fragmento: su id, su texto, sus metadatos (documento y
 sección) y su vector. Buscar es comparar el vector de la pregunta con todos los
 guardados y quedarse con los más cercanos.
 
-Prueba:  python -m rag.base_vectorial "¿cuánto cuesta el domicilio en Pasto?"
+Prueba:  python -m rag.base_vectorial "¿Qué incluye Tablero Express?"
 """
 import sys
 
@@ -52,7 +52,7 @@ def buscar(pregunta, k=FRAGMENTOS_A_RECUPERAR):
 
 
 if __name__ == "__main__":
-    pregunta = sys.argv[1] if len(sys.argv) > 1 else "¿Cuánto cuesta el domicilio en Pasto?"
+    pregunta = sys.argv[1] if len(sys.argv) > 1 else "¿Qué incluye Tablero Express?"
     print(f"\nPregunta: {pregunta}\n")
     for i, f in enumerate(buscar(pregunta), start=1):
         print(f"{i}. distancia {f['distancia']:.3f} · {f['documento']} · {f['ubicacion']}")
