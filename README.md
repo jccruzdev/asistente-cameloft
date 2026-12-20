@@ -99,3 +99,5 @@ Escriba `salir` para cerrar la consola. Repita la indexación cuando cambien los
 La configuración revisada recupera cinco fragmentos y usa una distancia máxima de 0,75 para decidir si consulta al modelo. Es un valor de prueba. Para justificar el límite definitivo, complete la [comparación de las dos rondas](evaluacion/resultados.md) manteniendo iguales los demás parámetros.
 
 </details>
+
+V1
