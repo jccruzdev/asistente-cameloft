@@ -40,8 +40,6 @@ Un escaneo es como una fotografía de una hoja. El **reconocimiento óptico de c
 2. Si no encuentra texto, convierte la página en imagen y **Gemma 3** transcribe lo que ve.
 3. Guarda la transcripción con el nombre del archivo y la página. Así puede reutilizarla en cada consulta.
 
-La matrícula mercantil escaneada aportó **18 fragmentos** en la copia revisada. Conviene comprobar nombres y cifras en el original. Una imagen borrosa puede producir errores y un encabezado seleccionable puede impedir que se active el OCR.
-
 ## 4. ¿Qué información se guarda y dónde?
 
 | Base de datos | Qué guarda | Para qué se usa |
@@ -101,5 +99,3 @@ Escriba `salir` para cerrar la consola. Repita la indexación cuando cambien los
 La configuración revisada recupera cinco fragmentos y usa una distancia máxima de 0,75 para decidir si consulta al modelo. Es un valor de prueba. Para justificar el límite definitivo, complete la [comparación de las dos rondas](evaluacion/resultados.md) manteniendo iguales los demás parámetros.
 
 </details>
-
-**Pendientes de la entrega** — Incorporar los resultados reales de la evaluación y de las tres consultas, la justificación del límite elegido y el enlace al video.
