@@ -26,7 +26,7 @@ CARPETA_DRIVE = os.getenv(
 CARPETA_DOCUMENTOS = "documentos"
 PIE_DE_PAGINA = "cameloft.com.co   |   Página"
 CARPETA_BASE = os.getenv("CARPETA_BASE", "base_vectorial")
-COLECCION = "superfresco"  # en ChromaDB, una colección es como una tabla
+COLECCION = "cameloft_analytics"  # en ChromaDB, una colección es como una tabla
 
 # Modelos de Ollama (se descargan una vez con  ollama pull <modelo>)
 MODELO_EMBEDDINGS = os.getenv("MODELO_EMBEDDINGS", "embeddinggemma")
